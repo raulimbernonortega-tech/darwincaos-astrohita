@@ -1,0 +1,30 @@
+# Cada hora copia de darwincaos.com (repositorio darwincaos, rama main) los datos que actualiza su robot:
+# vídeos, miniaturas, agenda (también la de AstroHita), noticias, satélites y basura espacial. La app no se toca.
+name: Datos de darwincaos.com
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: datos
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copiar datos
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/raulimbernonortega-tech/darwincaos.git /tmp/src
+          git -C /tmp/src sparse-checkout set data
+          for f in eventos.json videos-info.json satelites.json basura-info.json sondas.json; do
+            if [ -f "/tmp/src/data/$f" ]; then cp "/tmp/src/data/$f" "data/$f"; fi
+          done
+          for d in miniaturas socios; do
+            if [ -d "/tmp/src/data/$d" ]; then rm -rf "data/$d"; cp -r "/tmp/src/data/$d" "data/$d"; fi
+          done
+          git config user.name "DarwinCaos (robot)"
+          git config user.email "noreply@darwincaos.com"
+          git add -A data
+          git diff --cached --quiet || { git commit -qm "Datos al día desde darwincaos.com"; git push -q; }
