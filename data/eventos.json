@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T15:46:53.429Z",
+ "actualizado": "2026-12-26T20:12:55.995Z",
  "videos": [
   {
    "id": "SdqS47XD82k",
@@ -685,7 +685,7 @@
  "lanzamientos": [
   {
    "nombre": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "fecha": "2026-12-26T20:07:45Z",
+   "fecha": "2026-12-26T21:14:27Z",
    "estado": "Go",
    "proveedor": "SpaceX",
    "cohete": "Falcon 9 Block 5",
@@ -866,19 +866,6 @@
    "relevante": false
   },
   {
-   "nombre": "Falcon 9 Block 5 | Axiom Space Mission 5",
-   "fecha": "2027-01-31T00:00:00Z",
-   "estado": "TBD",
-   "proveedor": "SpaceX",
-   "cohete": "Falcon 9 Block 5",
-   "lugar": "Cape Canaveral SFS, FL, USA",
-   "mision": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
-   "tipo": "Tourism",
-   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192522.jpeg",
-   "enlace": null,
-   "relevante": true
-  },
-  {
    "nombre": "Falcon 9 Block 5 | NROL-195",
    "fecha": "2027-01-31T00:00:00Z",
    "estado": "TBD",
@@ -888,32 +875,6 @@
    "mision": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
    "tipo": "Government/Top Secret",
    "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
-   "enlace": null,
-   "relevante": false
-  },
-  {
-   "nombre": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-   "fecha": "2027-01-31T00:00:00Z",
-   "estado": "TBD",
-   "proveedor": "SpaceX",
-   "cohete": "Falcon 9 Block 5",
-   "lugar": "Cape Canaveral SFS, FL, USA",
-   "mision": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-   "tipo": "Government/Top Secret",
-   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "enlace": null,
-   "relevante": false
-  },
-  {
-   "nombre": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-   "fecha": "2027-01-31T00:00:00Z",
-   "estado": "TBD",
-   "proveedor": "SpaceX",
-   "cohete": "Falcon 9 Block 5",
-   "lugar": "Vandenberg SFB, CA, USA",
-   "mision": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-   "tipo": "Government/Top Secret",
-   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "enlace": null,
    "relevante": false
   },
@@ -1010,19 +971,6 @@
    "relevante": true
   },
   {
-   "nombre": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-   "fecha": "2027-02-28T00:00:00Z",
-   "estado": "TBD",
-   "proveedor": "SpaceX",
-   "cohete": "Falcon 9 Block 5",
-   "lugar": "Vandenberg SFB, CA, USA",
-   "mision": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-   "tipo": "Government/Top Secret",
-   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "enlace": null,
-   "relevante": false
-  },
-  {
    "nombre": "Falcon 9 Block 5 | SICRAL 3A",
    "fecha": "2027-02-28T00:00:00Z",
    "estado": "TBD",
@@ -1099,19 +1047,6 @@
    "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192609.jpeg",
    "enlace": null,
    "relevante": true
-  },
-  {
-   "nombre": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer H",
-   "fecha": "2027-03-31T00:00:00Z",
-   "estado": "TBD",
-   "proveedor": "SpaceX",
-   "cohete": "Falcon 9 Block 5",
-   "lugar": "Vandenberg SFB, CA, USA",
-   "mision": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-   "tipo": "Government/Top Secret",
-   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "enlace": null,
-   "relevante": false
   },
   {
    "nombre": "Soyuz 2.1a | Soyuz MS-30",
@@ -1203,6 +1138,71 @@
    "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "enlace": null,
    "relevante": false
+  },
+  {
+   "nombre": "Falcon 9 Block 5 | Haven-1",
+   "fecha": "2027-03-31T00:00:00Z",
+   "estado": "TBD",
+   "proveedor": "SpaceX",
+   "cohete": "Falcon 9 Block 5",
+   "lugar": "Cape Canaveral SFS, FL, USA",
+   "mision": "Commercial space station developed by Vast",
+   "tipo": "Human Exploration",
+   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "enlace": null,
+   "relevante": true
+  },
+  {
+   "nombre": "Falcon 9 Block 5 | Nova-C IM-3",
+   "fecha": "2027-03-31T00:00:00Z",
+   "estado": "TBD",
+   "proveedor": "SpaceX",
+   "cohete": "Falcon 9 Block 5",
+   "lugar": "Cape Canaveral SFS, FL, USA",
+   "mision": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface. This mission also includes a rideshare possibility due to available excess capacity on the launch vehicle.",
+   "tipo": "Lunar Exploration",
+   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "enlace": null,
+   "relevante": true
+  },
+  {
+   "nombre": "Falcon 9 Block 5 | WSF-M2 & BLAZE-2 (USSF-178)",
+   "fecha": "2027-03-31T00:00:00Z",
+   "estado": "TBD",
+   "proveedor": "SpaceX",
+   "cohete": "Falcon 9 Block 5",
+   "lugar": "Vandenberg SFB, CA, USA",
+   "mision": "Second Weather System Follow-on (WSF) satellite.\r\n\r\nWSF-M (Weather System Follow-on - Microwave) is the next-generation operational environmental satellite system for the Department of Defense (DoD), to replace the microwave wavelength weather forecasting capabilities of the DMSP satellites.\r\n\r\nBall Aerospace has been selected in late November 2017 to be the prime contractor for 2 Low Earth Orbit (LEO) weather satellites with a passive microwave imaging radiometer instrument and hosted Government furnished energetic charged particle (ECP) sensor space weather payload developed by the Air Force Research Laboratory. The radiometer leverages the Ball-built Global Precipitation Measurement (GPM) Microwave Imager (GMI) instrument. \r\n\r\nThis mission will improve weather forecasting over maritime regions by taking global measurements of the atmosphere and ocean surface.\r\n\r\nThe launch will also include BLAZE-2, a launch opportunity for operational, research, development, and prototype small satellites from across the DoD.",
+   "tipo": "Earth Science",
+   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "enlace": null,
+   "relevante": false
+  },
+  {
+   "nombre": "LVM-3 | Gaganyaan-1",
+   "fecha": "2027-03-31T00:00:00Z",
+   "estado": "TBD",
+   "proveedor": "Indian Space Research Organization",
+   "cohete": "Launch Vehicle Mark-3 (GSLV Mk III)",
+   "lugar": "Satish Dhawan Space Centre, India",
+   "mision": "First uncrewed orbital test flight of the Gaganyaan capsule.",
+   "tipo": "Test Flight",
+   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193746.jpeg",
+   "enlace": null,
+   "relevante": true
+  },
+  {
+   "nombre": "New Glenn | BlueBird 17-19 (Block 2 #12-14)",
+   "fecha": "2027-03-31T00:00:00Z",
+   "estado": "TBD",
+   "proveedor": "Blue Origin",
+   "cohete": "New Glenn",
+   "lugar": "Cape Canaveral SFS, FL, USA",
+   "mision": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
+   "tipo": "Communications",
+   "imagen": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_thumbnail_20240313170027.jpeg",
+   "enlace": null,
+   "relevante": true
   }
  ],
  "noticias": [
